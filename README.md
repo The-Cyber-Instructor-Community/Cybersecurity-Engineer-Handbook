@@ -7,7 +7,7 @@ Getting started:
 Table of Contents:
 - [Security Engineering](security-engineer.md) (Starting point and common concepts for all specializations)
 - [Application Security](appsec-engineer.md)
-- [Infrastructure Security](infrastructure-security-engineer.md)
+- [Infrastructure Security](infrasec-engineer.md)
 - [Penetration Testing](pentest-engineer.md)
 - [Detection and IR Engineer](detection-engineer.md)
 - [Digital Forensics and Incident Response](dfir-engineer.md)
