@@ -28,10 +28,11 @@ Everything you need to learn to become a great security engineer, organized by r
 
 ## Learn with The Cyber Instructor
 
-1) **[AI for Cybersecurity bootcamp](https://link.thecyberinstructor.com/aiforcyber?utm_source=github&utm_medium=handbook&utm_content=readme)**: a 6-week live bootcamp for security engineers who want to build, deploy and measure real AI agents and models. Next cohort starts January 15, 2027.
-2) **[TCI Pro](https://link.thecyberinstructor.com/tci-pro?utm_source=github&utm_medium=handbook&utm_content=readme)**: learn at your own pace with expert videos, hands-on exercises with instant AI feedback and a Discord community of 2,000+ members. Start with a 3-day free trial.
-3) **[The Cyber Instructor newsletter](https://thecyberinstructor.substack.com/)**: weekly cybersecurity insights in your inbox.
-4) **[Kickstart Your Security Engineering Career](https://kickstartseceng.com/)**: the book, if you prefer to read.
+1) **[AI for Cybersecurity Essentials](https://link.thecyberinstructor.com/aiforcyber-essentials?utm_source=github&utm_medium=handbook&utm_content=readme)**: a free, self-paced 2-hour course on building models, agents and RAG pipelines, with a hands-on assignment.
+2) **[AI for Cybersecurity bootcamp](https://link.thecyberinstructor.com/aiforcyber?utm_source=github&utm_medium=handbook&utm_content=readme)**: a 6-week live bootcamp for security engineers who want to build, deploy and measure real AI agents and models. Next cohort starts January 15, 2027.
+3) **[TCI Pro](https://link.thecyberinstructor.com/tci-pro?utm_source=github&utm_medium=handbook&utm_content=readme)**: learn at your own pace with expert videos, hands-on exercises with instant AI feedback and a Discord community of 2,000+ members. Start with a 3-day free trial.
+4) **[The Cyber Instructor newsletter](https://thecyberinstructor.substack.com/)**: weekly cybersecurity insights in your inbox.
+5) **[Kickstart Your Security Engineering Career](https://kickstartseceng.com/)**: the book, if you prefer to read.
 
 Have questions? Email contact@thecyberinstructor.com.
 
