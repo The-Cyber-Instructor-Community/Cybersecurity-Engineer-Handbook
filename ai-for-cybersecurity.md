@@ -128,14 +128,26 @@ AI Governance and Compliance:
 * Bias, fairness, and accountability in security AI systems
 
 Resources:
-[AI for Cybersecurity Bootcamp](https://link.thecyberinstructor.com/aiforcyber)
-[Prompt Engineering](https://learnprompting.org/docs/basics/introduction)
-[Understading Tokens](https://blogs.nvidia.com/blog/ai-tokens-explained/)
-[Understanding Embeddings and Tokens](https://medium.com/@saschametzger/what-are-tokens-vectors-and-embeddings-how-do-you-create-them-e2a3e698e037)
-[Deep Eval Guide](https://codemaker2016.medium.com/understanding-deepeval-a-practical-guide-for-evaluating-large-language-models-d7272b6c2634)
-[OWASP Top 10 for LLMs](https://owasp.org/www-project-top-10-for-large-language-model-applications/)
-[MITRE ATLAS](https://atlas.mitre.org/)
-[NIST AI Risk Management Framework](https://www.nist.gov/system/files/documents/2023/01/26/AI%20RMF%201.0.pdf)
-[Garak LLM vulnerability scanner](https://github.com/leondz/garak)
-[Ollama - run LLMs locally](https://ollama.com/)
-[LangFlow - build AI agents visually](https://www.langflow.org/)
+* [AI for Cybersecurity Bootcamp](https://link.thecyberinstructor.com/aiforcyber?utm_source=github&utm_medium=handbook&utm_content=ai-guide)
+* [Prompt Engineering](https://learnprompting.org/docs/basics/introduction)
+* [Understanding Tokens](https://blogs.nvidia.com/blog/ai-tokens-explained/)
+* [Understanding Embeddings and Tokens](https://medium.com/@saschametzger/what-are-tokens-vectors-and-embeddings-how-do-you-create-them-e2a3e698e037)
+* [Deep Eval Guide](https://codemaker2016.medium.com/understanding-deepeval-a-practical-guide-for-evaluating-large-language-models-d7272b6c2634)
+* [OWASP Top 10 for LLMs](https://owasp.org/www-project-top-10-for-large-language-model-applications/)
+* [MITRE ATLAS](https://atlas.mitre.org/)
+* [NIST AI Risk Management Framework](https://www.nist.gov/system/files/documents/2023/01/26/AI%20RMF%201.0.pdf)
+* [Garak LLM vulnerability scanner](https://github.com/leondz/garak)
+* [Ollama - run LLMs locally](https://ollama.com/)
+* [LangFlow - build AI agents visually](https://www.langflow.org/)
+
+---
+
+### Learn with The Cyber Instructor
+
+Want to build these skills hands-on with an instructor and a cohort?
+
+1) [AI for Cybersecurity bootcamp](https://link.thecyberinstructor.com/aiforcyber?utm_source=github&utm_medium=handbook&utm_content=ai-guide): a 6-week live bootcamp for security engineers who want to build, deploy and measure real AI agents and models. Next cohort starts January 15, 2027.
+2) [TCI Pro](https://link.thecyberinstructor.com/tci-pro?utm_source=github&utm_medium=handbook&utm_content=ai-guide): learn at your own pace with expert videos, hands-on exercises with instant AI feedback and a Discord community of 2,000+ members. Start with a 3-day free trial.
+3) [The Cyber Instructor newsletter](https://thecyberinstructor.substack.com/): weekly cybersecurity insights in your inbox.
+
+[Back to the handbook](README.md)
