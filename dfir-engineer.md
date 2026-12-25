@@ -294,3 +294,15 @@ Relevant Certifications:
 * GREM (GIAC Reverse Engineering Malware)
 * EnCE (EnCase Certified Examiner)
 * CFCE (Certified Forensic Computer Examiner — IACIS)
+
+---
+
+### Learn with The Cyber Instructor
+
+AI can speed up log analysis and incident timelines, and AI systems are becoming part of the incidents you investigate.
+
+1) [AI for Cybersecurity bootcamp](https://link.thecyberinstructor.com/aiforcyber?utm_source=github&utm_medium=handbook&utm_content=dfir): a 6-week live bootcamp for security engineers who want to build, deploy and measure real AI agents and models. Next cohort starts January 15, 2027.
+2) [TCI Pro](https://link.thecyberinstructor.com/tci-pro?utm_source=github&utm_medium=handbook&utm_content=dfir): learn at your own pace with expert videos, hands-on exercises with instant AI feedback and a Discord community of 2,000+ members. Start with a 3-day free trial.
+3) [The Cyber Instructor newsletter](https://thecyberinstructor.substack.com/): weekly cybersecurity insights in your inbox.
+
+[Back to the handbook](README.md)
